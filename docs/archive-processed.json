@@ -65,7 +65,7 @@
   },
   "us6000rsy1": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:04.339448Z",
+    "processed_utc": "2026-11-30T08:44:25.852976Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us6000rgf4": {
@@ -97,12 +97,12 @@
   },
   "us6000qw60": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:04.764838Z",
+    "processed_utc": "2026-11-30T08:44:26.279551Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us6000qvsf": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:05.343979Z",
+    "processed_utc": "2026-11-30T08:44:26.693910Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000qdyl": {
@@ -161,7 +161,7 @@
   },
   "nc75095651": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:05.994609Z",
+    "processed_utc": "2026-11-30T08:44:27.133859Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000n7n8": {
@@ -305,17 +305,17 @@
   },
   "us7000j553": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:06.534786Z",
+    "processed_utc": "2026-11-30T08:44:27.553097Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000j36j": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:07.064884Z",
+    "processed_utc": "2026-11-30T08:44:28.032920Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000j2yw": {
     "status": "error",
-    "processed_utc": "2026-11-29T20:43:07.447952Z",
+    "processed_utc": "2026-11-30T08:44:28.413185Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000ishe": {
@@ -503,5 +503,10 @@
     "status": "accepted",
     "processed_utc": "2026-10-25T05:02:56.684235Z",
     "signal_score": 6.5
+  },
+  "us6000uee5": {
+    "status": "accepted",
+    "processed_utc": "2026-11-30T08:44:25.396717Z",
+    "signal_score": 9.7
   }
 }

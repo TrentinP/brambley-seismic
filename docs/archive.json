@@ -1,5 +1,20 @@
 [
   {
+    "event_id": "us6000uee5",
+    "magnitude": 7.4,
+    "place": "295 km ESE of Attu Station, Alaska",
+    "origin_utc": "2026-11-30T03:07:41.480000Z",
+    "usgs_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5",
+    "scope": "global",
+    "station": "R1C99",
+    "channel": "EHZ",
+    "waveform": "archive/us6000uee5.png",
+    "signal_score": 9.7,
+    "latitude": 51.7693,
+    "longitude": 177.1494,
+    "depth_km": 10.0
+  },
+  {
     "event_id": "pt26297050",
     "magnitude": 7.0,
     "place": "Bonin Islands, Japan region",
