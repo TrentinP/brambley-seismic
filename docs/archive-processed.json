@@ -65,7 +65,7 @@
   },
   "us6000rsy1": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:23.255294Z",
+    "processed_utc": "2026-12-13T04:42:43.425249Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us6000rgf4": {
@@ -97,12 +97,12 @@
   },
   "us6000qw60": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:23.846181Z",
+    "processed_utc": "2026-12-13T04:42:43.906286Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us6000qvsf": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:24.437334Z",
+    "processed_utc": "2026-12-13T04:42:44.446440Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000qdyl": {
@@ -161,7 +161,7 @@
   },
   "nc75095651": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:25.091170Z",
+    "processed_utc": "2026-12-13T04:42:45.015574Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000n7n8": {
@@ -305,17 +305,17 @@
   },
   "us7000j553": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:25.782092Z",
+    "processed_utc": "2026-12-13T04:42:45.469857Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000j36j": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:26.360488Z",
+    "processed_utc": "2026-12-13T04:42:45.972791Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000j2yw": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:48:26.914292Z",
+    "processed_utc": "2026-12-13T04:42:46.460381Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000ishe": {
@@ -476,7 +476,7 @@
   },
   "us6000dher": {
     "status": "error",
-    "processed_utc": "2026-12-12T09:49:27.401342Z",
+    "processed_utc": "2026-12-13T04:43:46.880165Z",
     "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "uw714111952": {
