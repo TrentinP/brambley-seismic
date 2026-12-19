@@ -65,8 +65,8 @@
   },
   "us6000rsy1": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.397097Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:02.233349Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us6000rgf4": {
     "status": "rejected",
@@ -97,13 +97,13 @@
   },
   "us6000qw60": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.409976Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:02.748919Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us6000qvsf": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.423657Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:03.286383Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000qdyl": {
     "status": "accepted",
@@ -161,8 +161,8 @@
   },
   "nc75095651": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.503426Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:03.905753Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000n7n8": {
     "status": "accepted",
@@ -305,18 +305,18 @@
   },
   "us7000j553": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.515693Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:04.368547Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000j36j": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.530471Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:04.844136Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000j2yw": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.547929Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:05.545833Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "us7000ishe": {
     "status": "accepted",
@@ -476,8 +476,8 @@
   },
   "us6000dher": {
     "status": "error",
-    "processed_utc": "2026-12-19T12:34:32.566505Z",
-    "error": "FDSNNoServiceException: The current client does not have a dataselect service."
+    "processed_utc": "2026-12-19T21:31:06.050034Z",
+    "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "uw714111952": {
     "status": "accepted",
