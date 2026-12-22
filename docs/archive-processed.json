@@ -65,7 +65,7 @@
   },
   "us6000rsy1": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.426423Z",
+    "processed_utc": "2026-12-22T00:50:56.751716Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us6000rgf4": {
@@ -97,12 +97,12 @@
   },
   "us6000qw60": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.438111Z",
+    "processed_utc": "2026-12-22T00:50:56.764478Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us6000qvsf": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.450409Z",
+    "processed_utc": "2026-12-22T00:50:56.776381Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us7000qdyl": {
@@ -161,7 +161,7 @@
   },
   "nc75095651": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.503993Z",
+    "processed_utc": "2026-12-22T00:50:56.828531Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us7000n7n8": {
@@ -305,17 +305,17 @@
   },
   "us7000j553": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.516722Z",
+    "processed_utc": "2026-12-22T00:50:56.840685Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us7000j36j": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.530679Z",
+    "processed_utc": "2026-12-22T00:50:56.890989Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us7000j2yw": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.583502Z",
+    "processed_utc": "2026-12-22T00:50:56.907477Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "us7000ishe": {
@@ -476,7 +476,7 @@
   },
   "us6000dher": {
     "status": "error",
-    "processed_utc": "2026-12-21T15:51:32.601365Z",
+    "processed_utc": "2026-12-22T00:50:56.925166Z",
     "error": "FDSNNoServiceException: The current client does not have a dataselect service."
   },
   "uw714111952": {
