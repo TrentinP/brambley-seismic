@@ -65,8 +65,8 @@
   },
   "us6000rsy1": {
     "status": "error",
-    "processed_utc": "2026-12-31T06:56:31.842425Z",
-    "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
+    "processed_utc": "2026-12-31T20:01:15.535668Z",
+    "error": "FDSNNoServiceException: No FDSN services could be discovered at 'https://data.raspberryshake.org'. This could be due to a temporary service outage or an invalid FDSN service address."
   },
   "us6000rgf4": {
     "status": "rejected",
@@ -97,12 +97,12 @@
   },
   "us6000qw60": {
     "status": "error",
-    "processed_utc": "2026-12-31T06:57:32.258232Z",
+    "processed_utc": "2026-12-31T20:02:27.482267Z",
     "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "us6000qvsf": {
     "status": "error",
-    "processed_utc": "2026-12-31T06:58:32.677218Z",
+    "processed_utc": "2026-12-31T20:03:27.969574Z",
     "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "us7000qdyl": {
@@ -161,7 +161,7 @@
   },
   "nc75095651": {
     "status": "error",
-    "processed_utc": "2026-12-31T06:59:33.154742Z",
+    "processed_utc": "2026-12-31T20:04:28.512481Z",
     "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "us7000n7n8": {
@@ -305,18 +305,18 @@
   },
   "us7000j553": {
     "status": "error",
-    "processed_utc": "2026-12-31T07:00:33.571338Z",
+    "processed_utc": "2026-12-31T20:05:29.097246Z",
     "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "us7000j36j": {
     "status": "error",
-    "processed_utc": "2026-12-31T07:01:34.018170Z",
+    "processed_utc": "2026-12-31T20:06:29.597263Z",
     "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "us7000j2yw": {
     "status": "error",
-    "processed_utc": "2026-12-31T07:02:34.499474Z",
-    "error": "FDSNException: Unknown HTTP code: 504\nDetailed response of server:\n\nGateway Time-out\n<html>\n<head><title>504 Gateway Time-out</title></head>\n<body>\n<center><h1>504 Gateway Time-out</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
+    "processed_utc": "2026-12-31T20:06:33.120462Z",
+    "error": "FDSNBadGatewayException: Service responds: Bad gateway \nHTTP Status code: 502\nDetailed response of server:\n\nBad Gateway\n<html>\n<head><title>502 Bad Gateway</title></head>\n<body>\n<center><h1>502 Bad Gateway</h1></center>\n<hr><center>nginx/1.31.10</center>\n</body>\n</html>"
   },
   "us7000ishe": {
     "status": "accepted",
@@ -476,7 +476,7 @@
   },
   "us6000dher": {
     "status": "error",
-    "processed_utc": "2026-12-31T07:02:35.000601Z",
+    "processed_utc": "2026-12-31T20:06:33.701936Z",
     "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
   },
   "uw714111952": {
